@@ -1,0 +1,71 @@
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+
+## Getting Started
+
+First, run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+
+## Learn More
+
+To learn more about Next.js, take a look at the following resources:
+
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+sass main.scss main.css --watch
+
+export PATH=$PATH:/c/Users/radmunn/AppData/Roaming/npm
+
+
+
+
+mongod --dbpath "C:\data\db"
+git pull origin main
+
+## Automation Testing Lab
+
+Materials prepared for the course lab are available here:
+
+- `docs/automation-testing-lab.md` - short description of the chosen application, scope and run guide
+- `docs/lab-test-cases.md` - 15 ключових тест-кейсів у markdown-таблиці
+- `docs/lab-report-uk.md` - готовий текст звіту українською мовою
+
+### E2E Commands
+
+On Windows PowerShell, use `cmd /c` to avoid the `npm.ps1` execution policy issue:
+
+```bash
+cmd /c npm install
+cmd /c npx playwright install chromium
+cmd /c npm run test:e2e
+```
+
+Optional commands:
+
+```bash
+cmd /c npm run test:e2e:headed
+cmd /c npm run test:e2e:ui
+```
